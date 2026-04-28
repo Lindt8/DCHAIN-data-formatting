@@ -1,4 +1,4 @@
-[DOI](https://doi.org/10.5281/zenodo.19845170)
+[DOI](https://doi.org/10.5281/zenodo.19845169)
 
 This repository serves as an archive for the procedures and scripts used for generation and formatting of the data libraries used by the  [DCHAIN-PHITS](https://doi.org/10.1016/j.nimb.2020.10.005) activation and decay code coupled to and distributed with the [PHITS general purpose Monte Carlo particle transport code](https://phits.jaea.go.jp/).
 
